@@ -4,30 +4,30 @@
 
 <a href="https://bazset.github.io/"><img src="assets/b-home.svg" alt="BAZSET Project Hub" width="250"></a> <a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="assets/b-arcade.svg" alt="Pocket arcade" width="200"></a> <a href="https://github.com/bazset/MiSTer_BAZSET"><img src="assets/b-mister.svg" alt="MiSTer cores" width="190"></a> <a href="https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/"><img src="assets/b-manager.svg" alt="Get Pocket Manager" width="250"></a> <a href="https://bazset.github.io/workshop.html"><img src="assets/b-workshop.svg" alt="Core Workshop" width="210"></a>
 
-<img src="assets/stats.svg" alt="69 Pocket releases, 92 MiSTer releases, free to download" width="100%">
+<img src="assets/stats.svg" alt="70 Pocket releases, 92 MiSTer releases, free to download" width="100%">
 
 <img src="assets/t-latest.svg" alt="New on Analogue Pocket" width="100%">
 
 <table>
 <tr>
+<td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#dynamiteduke"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/dynamiteduke/marquee-color.jpg" alt="Dynamite Duke Multicore" width="100%"></a><br><b>Dynamite Duke Multicore</b></td>
 <td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#nichibutsuarmedf"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/nichibutsuarmedf/marquee-color.jpg" alt="Nichibutsu Armed F" width="100%"></a><br><b>Nichibutsu Armed F</b></td>
+</tr>
+<tr>
 <td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#konami_scramble"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/konami_scramble/marquee-color.jpg" alt="Konami Scramble" width="100%"></a><br><b>Konami Scramble</b></td>
-</tr>
-<tr>
 <td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#nichibutsum68000"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/nichibutsum68000/marquee-color.jpg" alt="Nichibutsu M68000 Multicore" width="100%"></a><br><b>Nichibutsu M68000 Multicore</b></td>
+</tr>
+<tr>
 <td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#leland"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/leland/marquee-color.jpg" alt="Leland Multicore" width="100%"></a><br><b>Leland Multicore</b></td>
-</tr>
-<tr>
 <td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#snk68"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/snk68/marquee-color.jpg" alt="SNK 68K" width="100%"></a><br><b>SNK 68K</b></td>
-<td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#capcomz80"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/capcomz80/marquee-color.jpg" alt="Capcom Z80 Multicore" width="100%"></a><br><b>Capcom Z80 Multicore</b></td>
 </tr>
 <tr>
+<td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#capcomz80"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/capcomz80/marquee-color.jpg" alt="Capcom Z80 Multicore" width="100%"></a><br><b>Capcom Z80 Multicore</b></td>
 <td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#williams"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/williams/marquee-color.jpg" alt="Williams Multicore" width="100%"></a><br><b>Williams Multicore</b></td>
-<td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#midwaymcr"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/midwaymcr/marquee-color.jpg" alt="Bally Midway MCR" width="100%"></a><br><b>Bally Midway MCR</b></td>
 </tr>
 </table>
 
-<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><b>See all 69 Pocket releases &rarr;</b></a>
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><b>See all 70 Pocket releases &rarr;</b></a>
 
 <img src="assets/t-mister.svg" alt="New on MiSTer FPGA" width="100%">
 
