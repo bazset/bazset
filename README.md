@@ -46,7 +46,7 @@
 </tr>
 <tr>
 <td width="50%" align="center"><a href="https://github.com/bazset/MiSTer_BAZSET/blob/main/_Arcade/_BAZSET/Gals%20Panic%20II%20%28English%29.mra"><img src="https://bazset.github.io/assets/workshop-art/gals_panic_ii.jpg" alt="Gals Panic II" width="100%"></a><br><b>Gals Panic II</b></td>
-<td width="50%" align="center"><a href="https://github.com/bazset/MiSTer_BAZSET/blob/main/_Arcade/_BAZSET/Space%20Gun%20%28World%29.mra"><img src="https://bazset.github.io/assets/workshop-art/space_gun.jpg" alt="Space Gun" width="100%"></a><br><b>Space Gun</b></td>
+<td width="50%" align="center"><a href="https://github.com/bazset/MiSTer_BAZSET/blob/main/_Arcade/_BAZSET/Space%20Gun%20%28World%29.mra"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/readme/spacegun.jpg" alt="Space Gun" width="100%"></a><br><b>Space Gun</b></td>
 </tr>
 </table>
 
