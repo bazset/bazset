@@ -4,30 +4,30 @@
 
 <a href="https://bazset.github.io/"><img src="assets/b-home.svg" alt="BAZSET Project Hub" width="250"></a> <a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="assets/b-arcade.svg" alt="Pocket arcade" width="200"></a> <a href="https://github.com/bazset/MiSTer_BAZSET"><img src="assets/b-mister.svg" alt="MiSTer cores" width="190"></a> <a href="https://bazset.github.io/OpenFPGA_BAZSET/pocket-manager/"><img src="assets/b-manager.svg" alt="Get Pocket Manager" width="250"></a> <a href="https://bazset.github.io/workshop.html"><img src="assets/b-workshop.svg" alt="Core Workshop" width="210"></a>
 
-<img src="assets/stats.svg" alt="77 Pocket releases, 92 MiSTer releases, free to download" width="100%">
+<img src="assets/stats.svg" alt="78 Pocket releases, 92 MiSTer releases, free to download" width="100%">
 
 <img src="assets/t-latest.svg" alt="New on Analogue Pocket" width="100%">
 
 <table>
 <tr>
+<td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#taitoz"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/taitoz/marquee-color.jpg" alt="Taito Z Multicore" width="100%"></a><br><b>Taito Z Multicore</b></td>
 <td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#ballysente"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/ballysente/marquee-color.jpg" alt="Bally/Sente SAC-1 Multicore" width="100%"></a><br><b>Bally/Sente SAC-1 Multicore</b></td>
+</tr>
+<tr>
 <td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#kanekopandora"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/kanekopandora/marquee-color.jpg" alt="Kaneko Pandora Multicore" width="100%"></a><br><b>Kaneko Pandora Multicore</b></td>
-</tr>
-<tr>
 <td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#seibuspi"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/seibuspi/marquee-color.jpg" alt="Seibu SPI Multicore" width="100%"></a><br><b>Seibu SPI Multicore</b></td>
+</tr>
+<tr>
 <td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#sega_vic_dual"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/sega_vic_dual/marquee-color.jpg" alt="Sega VIC Dual" width="100%"></a><br><b>Sega VIC Dual</b></td>
-</tr>
-<tr>
 <td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#xexex"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/xexex/marquee-color.jpg" alt="Xexex" width="100%"></a><br><b>Xexex</b></td>
-<td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#atari68k"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/atari68k/marquee-color.jpg" alt="Atari 68K Multicore" width="100%"></a><br><b>Atari 68K Multicore</b></td>
 </tr>
 <tr>
+<td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#atari68k"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/atari68k/marquee-color.jpg" alt="Atari 68K Multicore" width="100%"></a><br><b>Atari 68K Multicore</b></td>
 <td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#tehkanz80"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/tehkanz80/marquee-color.jpg" alt="Tehkan Z80 Multicore" width="100%"></a><br><b>Tehkan Z80 Multicore</b></td>
-<td width="50%" align="center"><a href="https://bazset.github.io/OpenFPGA_BAZSET/#dynamiteduke"><img src="https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/docs/assets/arcade/dynamiteduke/marquee-color.jpg" alt="Dynamite Duke Multicore" width="100%"></a><br><b>Dynamite Duke Multicore</b></td>
 </tr>
 </table>
 
-<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><b>See all 77 Pocket releases &rarr;</b></a>
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><b>See all 78 Pocket releases &rarr;</b></a>
 
 <img src="assets/t-mister.svg" alt="New on MiSTer FPGA" width="100%">
 
